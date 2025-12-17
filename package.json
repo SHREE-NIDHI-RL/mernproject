@@ -1,0 +1,15 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Backend API server",
+  "main": "Backend/entry.js",
+  "scripts": {
+    "start": "node Backend/entry.js",
+    "dev": "cd Backend && npm run dev"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.1"
+  }
+}
